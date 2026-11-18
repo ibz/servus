@@ -1,3 +1,7 @@
+# This project has been discontinued
+
+## Servus (2022 - 2026)
+
 # Servus
 
 ![logo](https://github.com/servus-social/servus/blob/master/logo.png?raw=true)
